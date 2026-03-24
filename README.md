@@ -42,3 +42,9 @@ Výsledný PDF soubor se vytvoří ve stejném umístění jako původní soubor
 - Některé pokročilé prvky SMART Notebook (interaktivní objekty, animace apod.) nelze do PDF převést — budou vynechány
 - Kvalita výstupu závisí na obsahu konkrétního souboru
 
+
+
+
+
+![](https://api.visitorbadge.io/api/VisitorHit?user=8minty&repo=ntbtopdf&countColor=%237B1E7A)
+
